@@ -5,6 +5,8 @@ ESG (Environmental, Social and Governance) investment emphasizes the importance 
 
 Integrated financial reporting that utilizes visualizations to convey non-financial metrics can make the investment decision process easier for non-professional investors. Additionally, investors are more likely to choose a company which reports on non-financial aspects of their business, and including ESG analysis during investment selection can improve portfolio performance in the U.S. market. 
 
+This project aims to bridge the gap between abstract ESG concepts and practical investment applications. Users can uncover meaningful insights, identify trends, and make well-informed investment decisions with ease. 
+
 # Key Features
 - Radar Chart Comparison Tool: Compare ESG ratings between 722 publicly traded companies
 - Boxplots by Industry Tool: Compare ESG ratings between 46 unique industries to contextualize individual company performance and identify industry outliers
